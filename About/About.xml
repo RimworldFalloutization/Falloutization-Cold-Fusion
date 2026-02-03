@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ModMetaData>
+    <packageId>Falloutization.ColdFusion</packageId>
+    <author>Canenald</author>
+    <name>Falloutization: Cold Fusion</name>
+    <description>A mod that renames and retextures Vanometric Power Cells into Cold Fusion Power Cells. Based on the TV series cold fusion diode. If Vanilla Furniture Expanded - Power is installed, it will also rename and retexture the small and large Vanometric Power Cells.</description>
+    <supportedVersions>
+        <li>1.6</li>
+    </supportedVersions>
+    <loadAfter>
+		<li>Ludeon.RimWorld</li>
+		<li>Ludeon.RimWorld.Royalty</li>
+		<li>Ludeon.RimWorld.Ideology</li>
+		<li>Ludeon.RimWorld.Odyssey</li>
+		<li>Ludeon.RimWorld.Biotech</li>
+		<li>Ludeon.RimWorld.Anomaly</li>
+        <li>VanillaExpanded.VFEPower</li>
+    </loadAfter>
+    <modVersion>1.0</modVersion>
+</ModMetaData>

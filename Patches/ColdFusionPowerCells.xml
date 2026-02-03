@@ -1,0 +1,104 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Patch>
+    <!-- Change label -->
+    <Operation Class="PatchOperationReplace">
+        <xpath>/Defs/ThingDef[defName="VanometricPowerCell"]/label</xpath>
+        <value>
+            <label>cold fusion power cell</label>
+        </value>
+    </Operation>
+
+    <!-- Change description -->
+    <Operation Class="PatchOperationReplace">
+        <xpath>/Defs/ThingDef[defName="VanometricPowerCell"]/description</xpath>
+        <value>
+            <description>An advanced pre-war power generation device based on cold fusion technology. This diode generates unlimited, clean energy through controlled nuclear fusion at room temperature. A relic of the old world's technological prowess, it requires no fuel and will continue producing power indefinitely.</description>
+        </value>
+    </Operation>
+
+    <!-- Change texture path -->
+    <Operation Class="PatchOperationReplace">
+        <xpath>/Defs/ThingDef[defName="VanometricPowerCell"]/graphicData/texPath</xpath>
+        <value>
+            <texPath>Things/Building/Special/ColdFusionPowerCell</texPath>
+        </value>
+    </Operation>
+
+    <!-- Change glow to bluish color -->
+    <Operation Class="PatchOperationReplace">
+        <xpath>/Defs/ThingDef[defName="VanometricPowerCell"]/comps/li[@Class='CompProperties_Glower']/glowColor</xpath>
+        <value>
+            <glowColor>(100, 150, 255, 0)</glowColor>
+        </value>
+    </Operation>
+
+    <!-- Patch VFE Power mod power cells if that mod is enabled -->
+    <Operation Class="PatchOperationFindMod">
+        <mods>
+            <li>Vanilla Furniture Expanded - Power</li>
+        </mods>
+        <match Class="PatchOperationSequence">
+            <operations>
+                <!-- Patch VFE Small Vanometric Power Cell -->
+                <li Class="PatchOperationReplace">
+                    <xpath>/Defs/ThingDef[defName="VFE_SmallVanometricPowerCell"]/label</xpath>
+                    <value>
+                        <label>small cold fusion power cell</label>
+                    </value>
+                </li>
+                <li Class="PatchOperationReplace">
+                    <xpath>/Defs/ThingDef[defName="VFE_SmallVanometricPowerCell"]/description</xpath>
+                    <value>
+                        <description>A small advanced pre-war power generation device based on cold fusion technology. This diode generates unlimited, clean energy through controlled nuclear fusion at room temperature. A relic of the old world's technological prowess, it requires no fuel and will continue producing power indefinitely.</description>
+                    </value>
+                </li>
+                <li Class="PatchOperationReplace">
+                    <xpath>/Defs/ThingDef[defName="VFE_SmallVanometricPowerCell"]/graphicData/texPath</xpath>
+                    <value>
+                        <texPath>Things/Building/Special/ColdFusionPowerCellSmall</texPath>
+                    </value>
+                </li>
+                <!-- Add bluish glow to small cold fusion power cell -->
+                <li Class="PatchOperationAdd">
+                    <xpath>/Defs/ThingDef[defName="VFE_SmallVanometricPowerCell"]/comps</xpath>
+                    <value>
+                        <li Class="CompProperties_Glower">
+                            <glowRadius>4</glowRadius>
+                            <glowColor>(100, 150, 255, 0)</glowColor>
+                        </li>
+                    </value>
+                </li>
+
+                <!-- Patch VFE Large Vanometric Power Cell -->
+                <li Class="PatchOperationReplace">
+                    <xpath>/Defs/ThingDef[defName="VFE_LargeVanometricPowerCell"]/label</xpath>
+                    <value>
+                        <label>large cold fusion power cell</label>
+                    </value>
+                </li>
+                <li Class="PatchOperationReplace">
+                    <xpath>/Defs/ThingDef[defName="VFE_LargeVanometricPowerCell"]/description</xpath>
+                    <value>
+                        <description>A large advanced pre-war power generation device based on cold fusion technology. This diode generates unlimited, clean energy through controlled nuclear fusion at room temperature. A relic of the old world's technological prowess, it requires no fuel and will continue producing power indefinitely.</description>
+                    </value>
+                </li>
+                <li Class="PatchOperationReplace">
+                    <xpath>/Defs/ThingDef[defName="VFE_LargeVanometricPowerCell"]/graphicData/texPath</xpath>
+                    <value>
+                        <texPath>Things/Building/Special/ColdFusionPowerCellLarge</texPath>
+                    </value>
+                </li>
+                <!-- Add bluish glow to large cold fusion power cell -->
+                <li Class="PatchOperationAdd">
+                    <xpath>/Defs/ThingDef[defName="VFE_LargeVanometricPowerCell"]/comps</xpath>
+                    <value>
+                        <li Class="CompProperties_Glower">
+                            <glowRadius>5</glowRadius>
+                            <glowColor>(100, 150, 255, 0)</glowColor>
+                        </li>
+                    </value>
+                </li>
+            </operations>
+        </match>
+    </Operation>
+</Patch>
